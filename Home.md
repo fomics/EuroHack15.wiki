@@ -15,7 +15,7 @@ This page contains material for the EuroHack15 OpenACC hackathon, held July 6-10
 ****
 ## Logging into CSCS machines
 
-* 
+ 
 
 ****
 
