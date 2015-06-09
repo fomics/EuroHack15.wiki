@@ -43,3 +43,14 @@ If you issue the command `module list` you will see your currently loaded module
 `module load scalasca`
 
 For a simple description of what a module provides use `module help <modulename>`
+
+###Compilation Environment
+
+In order to compile codes you will need to select a programming environment for a specific compiler.
+Available compilers on Daint are the Cray compiler, Intel and Gnu and these are loaded using the
+module names as shown in the following table.
+
+* Cray
+* PGI
+* Intel
+* GNU
