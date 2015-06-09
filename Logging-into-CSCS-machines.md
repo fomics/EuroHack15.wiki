@@ -11,7 +11,7 @@ In order to gain access to CSCS systems you need to first access our front-end m
 accessible as ela.cscs.ch.
 Access Ela by means of ssh as follows:
 
-   ssh -Y hckXX@ela.cscs.ch
+`ssh -Y hckXX@ela.cscs.ch`
 
 ### Accessing CSCS systems - Piz Daint
 
@@ -20,13 +20,13 @@ set of front-end nodes which you would typically access for compilation, batch j
 transfers and use of performance tools. The front end nodes are accessible as daint.cscs.ch and
 you can access these as:
 
-   ssh -Y daint
+`ssh -Y daint`
 
 We wish to avoid the need to use batch submission scripts and therefore we need to access the
 internal login nodes of Piz Daint directly. The internal nodes are named as daint01, daint02 and
 daint03 and from Ela you can access these as:
 
-   ssh -Y daintYY
+`ssh -Y daintYY`
 
 where YY is one of 01, 02 or 03.
 
