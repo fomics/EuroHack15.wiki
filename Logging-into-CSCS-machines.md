@@ -1,5 +1,7 @@
 ## Programming Environment for EuroHack15
 
+`CODE`
+
 Your account will be given to you either by the project lead or one of the project mentors in late May.
 
 ### Accessing CSCS systems - the front end node Ela
