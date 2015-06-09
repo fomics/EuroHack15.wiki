@@ -38,9 +38,7 @@ available on the compute nodes, however, it is volatile, and might be scrubbed i
 long periods of time.
 
 CSCS uses the module command to change your programming environment.
-If you issue the command 
-
-'module list' 
+If you issue the command `module list` 
 
 you will see your currently loaded modules. If you issue the command 
 
