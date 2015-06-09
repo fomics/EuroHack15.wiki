@@ -47,10 +47,23 @@ For a simple description of what a module provides use `module help <modulename>
 ###Compilation Environment
 
 In order to compile codes you will need to select a programming environment for a specific compiler.
-Available compilers on Daint are the Cray compiler, Intel and Gnu and these are loaded using the
+Available compilers on Daint are the Cray compiler, Intel and GNU and these are loaded using the
 module names as shown in the following table.
 
 * Cray `PrgEnv-cray`
 * PGI `PrgEnv-pgi`
 * Intel `PrgEnv-intel`
 * GNU `PrgEnv-gnu`
+
+The compiler programming environments on the Cray XC30 provides convenient wrappers that you
+can use for compilation, and these wrappers ensure that any libraries and header files that you have
+loaded through the module command are included or linked automatically.
+The wrapper command for Fortran codes is `ftn`
+The wrapper command for C++ codes is `CC`
+The wrapper command for C codes is `cc`
+You just need to use these wrappers and they will take care of adding the include paths and linking
+the libraries. You may need to load additional modules, and then the wrappers will again take care of
+adding the correct paths.
+You will just need to compile an executable from a single source file as in this example for a Fortran
+code:
+
