@@ -125,7 +125,5 @@ To launch 8 threads of an OpenMP job you need to specify the number of threads u
 OMP_NUM_THREADS variable and then you need to tell aprun that you want 4 processes using the “-
 n” flag with 8 threads using the “-d” flag as follows:
 
-`
-export OMP_NUM_THREADS=8
-aprun -n 4 -d 8 ./ompexe1
-`
+`export OMP_NUM_THREADS=8`
+`aprun -n 4 -d 8 ./ompexe1`
