@@ -1,7 +1,5 @@
 ## Programming Environment for EuroHack15
 
-`CODE`
-
 Your account will be given to you either by the project lead or one of the project mentors in late May.
 
 ### Accessing CSCS systems - the front end node Ela
@@ -40,8 +38,20 @@ available on the compute nodes, however, it is volatile, and might be scrubbed i
 long periods of time.
 
 CSCS uses the module command to change your programming environment.
-If you issue the command 'module list' you will see your currently loaded modules.
-If you issue the command 'module avail' you see all of the available modules that you can load.
-If you want to load a module then issue the command 'module load <modulename>' for some
-<modulename>, for example 'module load scalasca'.
-For a simple description of what a module provides use 'module help <modulename>'.
+If you issue the command 
+
+'module list' 
+
+you will see your currently loaded modules. If you issue the command 
+
+'module avail'
+
+you see all of the available modules that you can load.  If you want to load a module then issue the command 'module load <modulename>' 
+
+for some <modulename>, for example,
+
+'module load scalasca'
+
+For a simple description of what a module provides use 
+
+'module help <modulename>'
