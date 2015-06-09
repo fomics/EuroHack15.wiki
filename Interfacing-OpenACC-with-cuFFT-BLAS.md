@@ -7,6 +7,8 @@ Many of the EuroHack projects require basic numerical operations like FFTs or le
 
 These libraries are heavily optimized for GPUs, and there is no reason to try to beat their performance by writing one's own.  The problem becomes one of interfacing the user's OpenACC code to these libraries.  Fortunately there are a number of comprehensive examples available:
 
+[OpenACC Interoperability Tricks by Jeff Larkin](https://www.pgroup.com/lit/articles/insider/v5n2a2.htm)
+
 [Interfacing an OpenACC program to cuFFT](https://www.olcf.ornl.gov/tutorials/mixing-openacc-with-gpu-libraries/)
 
 [OpenACC/cuFFT interoperability by Adam Simpson](https://github.com/olcf/accelerator_interoperability)
