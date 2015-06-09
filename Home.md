@@ -5,15 +5,19 @@ This page contains material for the EuroHack15 OpenACC hackathon, held July 6-10
 ****
 
 ****
-## Lecture materials:
-* [[Programming Environment for Practicals]]
-* [[Lecture Unit: OpenACC]]
-* [[Lecture Unit: GPU-enabled Libraries]]
+[[Logging into CSCS machines]]
+
+
+
+****
+## Resources:
+* [[Interfacing OpenACC with cuFFT/BLAS]]
 
 ****
 
 ****
 ## Logging into CSCS machines
+
 
  
 
