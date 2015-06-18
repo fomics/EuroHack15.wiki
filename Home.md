@@ -11,8 +11,6 @@ This page contains material for the EuroHack15 OpenACC hackathon, held July 6-10
 
 [[Performance Profiling]]
 
-[OpenACC profiling examples for CSCS/USI Summer School](https://bitbucket.org/jgphpc/pug/issue/36/summer-school-openacc-cce-perftools)
-
 ****
 ## Resources:
 * [[Interfacing OpenACC with cuFFT/BLAS]]
