@@ -1,5 +1,9 @@
-# Server side (PizDaint)
-* start the server on daint:
+# Description
+"VNC (Virtual Network Computing) allows users to display a remote desktop. It transmits the keyboard and mouse events from one computer to another, relaying the graphical screen updates back in the other direction, over the network" => an easy way to use graphical applications over a slow network.
+There are a number of variants of VNC, most of them will work as follows:
+
+# Server side (= PizDaint)
+* start the vnc server on daint:
     * myusername@daint103:~ $ /usr/bin/vncserver
 ```
 You will require a password to access your desktops.
@@ -28,18 +32,18 @@ xterm -r -fs 16 -fa "Monospace" -fg black -bg white &
 
 
 
-# Client side (you !)
-## mac
+# Client side (= you !)
+## Mac
 * TightVNC Viewer => port install **tightvnc**
     * i am using version 1.3.10_1
 
 
 
-## windows
+## Windows
 * http://www.tightvnc.com/download.php
 
 
 
-## linux
+## Linux
 * debian/ubuntu: 
     * sudo apt-get install **xtightvncviewer**   # for instance...
