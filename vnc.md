@@ -36,8 +36,14 @@ xterm -r -fs 16 -fa "Monospace" -fg black -bg white &
 ## Mac
 * TightVNC Viewer => port install **tightvnc**
     * i am using version 1.3.10_1
-
-
+    * apps/vnc/vncviewer -via piccinal@ela2.login.cscs.ch daint103:3
+```
+Connected to RFB server, using protocol version 3.7
+Enabling TightVNC protocol extensions
+Performing standard VNC authentication
+Password:
+Authentication successful
+```
 
 ## Windows
 * http://www.tightvnc.com/download.php
