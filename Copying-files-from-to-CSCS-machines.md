@@ -10,6 +10,8 @@ Beware: we all share this directory!
 
 `ssh ela.cscs.ch "ssh daint \"cd /scratch/daint/username; tar -zcvf - files\"" | tar -zxvf -`
 
+### Method 3:  Copying with GridFTP.  I have never done this, but our storage people assure us this should work.  
 
+[CSCS Data Mover](https://github.com/fomics/EuroHack15/blob/master/doc/data_mover_user_meeting_2015.pdf)
 
 
