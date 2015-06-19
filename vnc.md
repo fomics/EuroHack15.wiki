@@ -48,6 +48,8 @@ Authentication successful
 ## Windows
 * http://www.tightvnc.com/download.php
 
+### windows/8.1 (64bits)
+
 
 
 ## Linux
