@@ -55,7 +55,7 @@ Authentication successful
     * setup the tunnel
 ![vnc_win8_01.png](https://github.com/fomics/EuroHack15/blob/master/doc/vnc/windows8/vnc_win8_01.png)
 
-    * start vncviewer using 9500+vncport (in that case 9500+6=9506):
+    * start vncviewer using 5900+vncport (in that case 5900+6=5906):
 ![vnc_win8_02.png](https://github.com/fomics/EuroHack15/blob/master/doc/vnc/windows8/vnc_win8_02.png)
 ![vnc_win8_03.png](https://github.com/fomics/EuroHack15/blob/master/doc/vnc/windows8/vnc_win8_03.png)
 ![vnc_win8_04.png](https://github.com/fomics/EuroHack15/blob/master/doc/vnc/windows8/vnc_win8_04.png)
