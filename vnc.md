@@ -50,12 +50,13 @@ Authentication successful
 ### windows/8.1 (64bits)
 * the (vncserver) server must be started on daint (see above)
 * Setup the tunnel (with plink)
-    * download plink from: http://www.chiark.greenend.org.uk/~sgtatham/putty/mirrors.html
-    * setup the tunnel
+    * Download and install plink from: http://www.chiark.greenend.org.uk/~sgtatham/putty/mirrors.html
+    * Setup the tunnel
 ![vnc_win8_01.png](https://github.com/fomics/EuroHack15/blob/master/doc/vnc/windows8/vnc_win8_01.png)
 
-* Download the vnc client from http://www.tightvnc.com/download.php    
-    * start vncviewer using 5900+vncport (in that case 5900+6=5906):
+* Setup the vnc client
+    * Download and install the vnc client from http://www.tightvnc.com/download.php    
+    * Start vncviewer using 5900+vncport (in that case 5900+6=5906):
 ![vnc_win8_02.png](https://github.com/fomics/EuroHack15/blob/master/doc/vnc/windows8/vnc_win8_02.png)
 ![vnc_win8_03.png](https://github.com/fomics/EuroHack15/blob/master/doc/vnc/windows8/vnc_win8_03.png)
 ![vnc_win8_04.png](https://github.com/fomics/EuroHack15/blob/master/doc/vnc/windows8/vnc_win8_04.png)
