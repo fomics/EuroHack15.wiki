@@ -1,6 +1,8 @@
 === PGI 15.5 Compiler ===
 
-Mat Colgrove has made a local installation of PGI 15.5.
+Mat Colgrove has made a local installation of PGI 15.5.  A makefile for an MPI-capable code is below.  The full example can be found at:
+
+[Lanczos MPI one- and two-sided communication with PGI 15.5](https://github.com/fomics/EuroHack15/tree/master/examples/cpu/lanczos)
 
     #
     # This benchmark tests the communication portion of the sparse matrix-vector multiplication
@@ -20,4 +22,3 @@ Mat Colgrove has made a local installation of PGI 15.5.
 
     clean:
             rm -f *.o *.exe
-`
