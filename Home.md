@@ -11,6 +11,8 @@ This page contains material for the EuroHack15 OpenACC hackathon, held July 6-10
 
 [[Performance Profiling]]
 
+[[Compiling with Latest Compilers]]
+
 ****
 ## Resources:
 * [[Interfacing OpenACC with cuFFT/BLAS]]
