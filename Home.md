@@ -13,6 +13,8 @@ This page contains material for the EuroHack15 OpenACC hackathon, held July 6-10
 
 [[Compiling with Latest Compilers]]
 
+[[Getting Started with OpenACC]]
+
 ****
 ## Resources:
 * [[Interfacing OpenACC with cuFFT/BLAS]]
