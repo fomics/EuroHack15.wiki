@@ -17,5 +17,5 @@ This page contains material for the EuroHack15 OpenACC hackathon, held July 6-10
 
 ****
 ## Resources:
-* [[Interfacing OpenACC with cuFFT/BLAS]]
+* [[Interfacing-OpenACC-with-cuFFT,-BLAS,-MKL,-FFTW]]
 
