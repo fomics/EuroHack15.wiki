@@ -96,7 +96,7 @@ During the EuroHack we will have a special reservation on the machine “eurohac
 available to the our accounts. For development you should use only few processors, e.g., max. 16.
 You should therefore issue the following command which will give you 16 processors for up to 1 hour:
 
-`salloc --res=eurohack --ntasks=16 --time=01:00:00`
+`salloc --res=eurohack15 --ntasks=16 --time=01:00:00`
 
 You will then have your prompt returned after a message such as the following:
 
