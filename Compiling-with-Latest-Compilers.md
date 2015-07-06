@@ -1,3 +1,17 @@
+If you create a file named .mypgirc in your home directory and fill it with the following lines, you will get access to Mat's installed 15.5 and 15.7 compilers, even using Cray's ftn wrapper.  Use ftn -VH15.5 to use the PGI 15.5 compiler, and -VH15.7 to use the PGI 15.7 compiler.  The later compilers have some new features and bug fixes that may be important.
+
+    switch "-VH15.5" is
+            early
+            help(Use the 15.5 compiler)
+            helpgroup(overall)
+            restart(/users/hck28/pgi/linux86-64/15.5/bin);
+
+    switch "-VH15.7" is
+            early
+            help(Use the 15.7 compiler)
+            helpgroup(overall)
+            restart(/users/hck28/pgi/linux86-64/15.7/bin);
+
 === PGI 15.5 Compiler ===
 
 Mat Colgrove has made a local installation of PGI 15.5.  A makefile for an MPI-capable code is below.  The full example can be found at:
