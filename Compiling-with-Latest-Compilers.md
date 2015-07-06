@@ -1,5 +1,6 @@
 ## Using CUDA Managed Memory with OpenACC and PGI Compilers
 The PGI 15.5 and 15.7 compilers (see below) have an option to allocate dynamic memory with CUDA Managed Memory.  For porting programs, this reduces the need to add most data clauses, though it has some limitations.  Add -ta=tesla:managed to your compile and link lines, and add the PGI lib directory to your LD_LIBRARY_PATH environment variable:
+
     ftn -VH15.7 -ta=tesla:managed .....
     export LD_LIBRARY_PATH=/users/hck28/pgi/linux86-64/15.7/lib:$LD_LIBRARY_PATH
     a.out
