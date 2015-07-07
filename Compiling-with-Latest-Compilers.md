@@ -18,6 +18,8 @@ If you create a file named .mypgirc in your home directory and fill it with the 
                 restart($COMPBASE/$COMPSYS/$COMPVER/bin);
 
 
+You will also want to add /users/hck38/pgi/linux86-64/15.7lib to the head of your LD_LIBRARY_PATH, as descrkbed below on this page, perhaps in your .bashrc file.
+
 ## PGI 15.5 Compiler
 
 Mat Colgrove has made a local installation of PGI 15.5.  A makefile for an MPI-capable code is below.  The full example can be found at:
