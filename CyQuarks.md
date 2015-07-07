@@ -1,5 +1,5 @@
 **PI:** Giannis Koutsou
 
-**Institutions:** The Cyprus Institute, University of Cyprus, Deutsches Elektronen-Synchrotron 
+**Institutions:** The Cyprus Institute (CYI), University of Cyprus (UCY), Deutsches Elektronen-Synchrotron  (DESN)
 
 **Application Area:** The application is in the domain of lattice Quantum Chromodynamics (lattice QCD), which is a method for solving numerically QCD, the fundamental field theory which describes the interactions between quarks, binding to form hadrons such as protons and neutrons.
