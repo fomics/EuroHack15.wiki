@@ -25,7 +25,7 @@ An example:
 
 If I build normally and run with PGI_ACC_NOTIFY=3 (print a line for each data movement and kernel launch):
 
-    pgcc -VH15.7 -o test-nomanaged test-managed.c -ta=tesla -Minfo
+    cc -dynamic -VH15.7 -o test-nomanaged test-managed.c -ta=tesla -Minfo
     main:
          12, Memory zero idiom, loop replaced by call to __c_mzero4
          15, Accelerator kernel generated
@@ -41,7 +41,7 @@ If I build normally and run with PGI_ACC_NOTIFY=3 (print a line for each data mo
 
 Note the lines for upload and download.  Now I build and run with managed memory:
 
-    pgcc -VH15.7 -o test-managed test-managed.c -ta=tesla:managed -Minfo
+    cc -dynamic -VH15.7 -o test-managed test-managed.c -ta=tesla:managed -Minfo
     main:
          12, Memory zero idiom, loop replaced by call to __c_mzero4
          15, Accelerator kernel generated
@@ -53,4 +53,4 @@ Note the lines for upload and download.  Now I build and run with managed memory
     launch CUDA kernel  file=/users/hck60/test/test-managed.c function=main line=15 device=0 num_gangs=8 num_workers=1 vector_length=128 grid=8 block=128
     0 errors
 
-The -Minfo messages are the same for the two compiles, but at runtime the version compiled for managed memory will dynamically allocate the arrays in managed memory, and the OpenACC runtime will leave the data movement to the CUDA driver.
+The -Minfo messages are the same for the two compiles, but at runtime the version compiled for managed memory will dynamically allocate the arrays in managed memory, and the OpenACC runtime will leave the data movement to the CUDA driver.  Remember to set the LD_LIBRARY_PATH for the PGI 15.7 install directory, as described in the Compiling with Latest Compilers page.
