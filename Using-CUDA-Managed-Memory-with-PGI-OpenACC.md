@@ -53,4 +53,4 @@ Note the lines for upload and download.  Now I build and run with managed memory
     launch CUDA kernel  file=/users/hck60/test/test-managed.c function=main line=15 device=0 num_gangs=8 num_workers=1 vector_length=128 grid=8 block=128
     0 errors
 
-The -Minfo messages are the same for the two compiles, but at runtime the version compiled for managed memory will dynamically allocate the arrays in managed memory, and the OpenACC runtime will leave the data movement to the CUDA driver.  Remember to set the LD_LIBRARY_PATH for the PGI 15.7 install directory, as described in the Compiling with Latest Compilers page.
+The -Minfo messages are the same for the two compiles, but at runtime the version compiled for managed memory will dynamically allocate the arrays in managed memory, and the OpenACC runtime will leave the data movement to the CUDA driver.  Remember to set the LD_LIBRARY_PATH for the PGI 15.7 install directory, as described in the [[Compiling with Latest Compilers]] page.
