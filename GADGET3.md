@@ -1,5 +1,5 @@
-**PI: ** Klaus Dolag
+**PI:** Klaus Dolag
 
-**Institution:** 
+**Institution:** University of Munich, Leibniz Supercomputing Centre, others
 
-**Application Area:**
+**Application Area:**  OpenMP/MPI parallelized TreePM-MHD-SPH code performing cosmological simulations within the astrophysics community 
