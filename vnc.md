@@ -34,7 +34,8 @@ xterm -r -fs 16 -fa "Monospace" -fg black -bg white &
 
 # Client side (= you !)
 ## Mac
-* TightVNC Viewer => port install **tightvnc**
+### TightVNC Viewer 
+* port install **tightvnc**
     * i am using version 1.3.10_1
     * apps/vnc/vncviewer -via piccinal@ela2.login.cscs.ch daint103:3
 ```
@@ -44,7 +45,10 @@ Performing standard VNC authentication
 Password:
 Authentication successful
 ```
-
+### Other viewers
+* ssh -f -L 5901:daint101.login.cscs.ch:5901 -C ela.cscs.ch -l $USER sleep 30
+* vncviewer localhost:1
+ 
 ## Windows
 
 ### windows/8.1 (64bits)
