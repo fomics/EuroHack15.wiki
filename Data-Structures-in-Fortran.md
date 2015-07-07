@@ -36,8 +36,7 @@ The second extension is that when data clauses are used, if the data being moved
 
     !$acc enter data copyin(x(:))
     do i = 1, n
-        #pragma acc enter data copyin( x[i].a[0:x[i].n] );
-        #pragma acc enter data copyin( x[i].b[0:x[i].n] );
+        !$acc enter data copyin( x(i)%a(:) );
+        !$acc enter data copyin( x(i)%b(:) );
     enddo
 
-If these extensions prove useful, we will consider proposing them to the OpenACC committee in the future.
