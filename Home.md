@@ -21,3 +21,16 @@ This page contains material for the EuroHack15 OpenACC hackathon, held July 6-10
 * [[cuBLAS-&-cuRAND-examples]]
 * [HackPad](https://hackpad.com/EuroHack-d3cCRS1X4xr)
 
+****
+
+## Application Teams
+
+* [[FluidFlow]]
+* [[LSDALTON]]
+* [[COSMIC Strings]]
+* [[CoreNeuron]]
+* [[GADGET3]]
+* [[ECHAM6]]
+* [[CyQuarks]]
+* [[Supernova]]
+* [[HiPSTAR]]
