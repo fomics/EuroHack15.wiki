@@ -48,21 +48,10 @@ Mat Colgrove has made a local installation of PGI 15.5.  A makefile for an MPI-c
 ## Sample Bash RC to use latest PGI
 
     test -s ~/.alias && . ~/.alias || true
-    
-    if [[ $HOSTNAME != ela* ]]; then
-    
-            #modules
-            module load craype-accel-nvidia35
-            module load cudatoolkit/6.5.14-1.0502.9613.6.1
-            module load fftw
-    
-            #pgi
-            export PGI=/users/hck28/pgi/linux86-64/15.5
-            export PATH=${PGI}/bin:$PATH
-            export LD_LIBRARY_PATH=${PGI}/lib:$LD_LIBRARY_PATH
-            export CC=pgCC
-            export FC=pgf90
-    fi
+   
+    export PGI=/users/hck28/pgi/linux86-64/15.5
+    export PATH=${PGI}/bin:$PATH
+    export LD_LIBRARY_PATH=${PGI}/lib:$LD_LIBRARY_PATH
     
     #terminal
     PS1='\[\e[0;32m\]\u\[\e[m\]@\h \[\e[1;34m\]\w\[\e[m\] \[\e[1;32m\]\$\[\e[m\] \[\e[1;37m\]'
