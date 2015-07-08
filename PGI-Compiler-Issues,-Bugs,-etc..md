@@ -63,3 +63,15 @@ This is the same issue as above
 
 ### acc update device(...) if(any(A(:,:).eq.3)) fails badly at compile time.
 We'll create a reproducer example to debug this.
+
+### Fortran inlining will fail when passing scalar actual argument to array dummy argument
+The compiler gives an error message about the datatype not matching, but in fact it's that it won't inline when a scalar actual argument is passed to an array dummy argument.  It's unlikely that we will fix the inliner in the near future, but we will try to give a better message.
+
+    subroutine sub( a, b, c )
+        real :: a(*), b(*), c(*)
+        ...
+    end subroutine
+    ...
+    real x, y(2), z(3)
+    call sub( x, y, z )
+    ! here, scalar x is passed to array dummy argument a, preventing the inlinining
