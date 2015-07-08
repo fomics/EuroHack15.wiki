@@ -78,3 +78,29 @@ The compiler gives an error message about the datatype not matching, but in fact
 
 ### pow math function is not always recognized as a builtin
 In C and C++, if you include <accelmath.h>, most of the common math.h functions (sin, sinf, exp, expf, ...) will be recognized as intrinsic functions for both the CPU and GPU, allowing the compiler to generate efficient inline code where appropriate.  The pow function in C++ has several other versions, such as pow(float,float), pow(double,double), pow(double,int), pow(double,long), and so on.  The powf(float,float) and pow(double,double) versions will be recognized, the others likely will not, and that may cause problems at compile time.
+
+### compiler sometimes gives no reason for not vectorizing a loop
+This is not necessarily a bug, but it's annoying and the compiler needs to tell why vector code was not generated.
+
+### If the only use of a pointer is in a data clause, the pointer assignment is apparently not preserved
+Use case:
+
+    float* p = inx.p;
+    #pragma acc data copyin(p[0:n])
+    {
+       ... // the p=inx.p assignment is getting deleted, and the data clause
+           // is using garbage pointer values
+
+### C++ class member in host_data clause isn't working
+
+    class{
+        float* x;
+        . . .
+        void foo(){
+            #pragma acc host_data use_device(x)
+            {
+                 do_something_with_cuda( x ); // not getting replaced
+            }
+        }
+        . . .
+
