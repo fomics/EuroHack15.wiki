@@ -136,5 +136,9 @@ This prints out information for the data copy for 'x' but not for 'y'.  The runt
 ### simple structs should be implicitly copy(); scalars should be implicitly firstprivate
 Cray seems to do the right thing, PGI complains about scalars being live-out, structs aren't getting implicit copy()
 
+## arrays or structs in firstprivate do not get initialized.
+Scalars seem to be handled by using the kernel argument as the firstprivate copy.
+
+
 ### Suggestion for -ta=tesla:pin
 Right now, -ta=tesla:pin works at runtime by trying to dynamically pin user data at the data clauses.  Perhaps a better solution is to work more like -ta=tesla:managed, to change the malloc/free, new/delete, allocate/deallocate to use pinned memory for dynamic memory and remember that, then to use async transfers for pinned buffers.
