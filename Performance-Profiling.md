@@ -16,3 +16,5 @@ As with all technology,  _the devil is in the details_.   Jean-Guillaume Piccina
 [Cray Perftools API](https://bitbucket.org/jgphpc/pug/issues/45/perftools-api)
 
 [Cray CRAY_ACC_DEBUG API](https://bitbucket.org/jgphpc/pug/issues/46/cray_acc_debug-api)
+
+[Nvidia nvprof](https://bitbucket.org/jgphpc/pug/issues/39/summer-school-openacc-cce-nvvp-nvprof)
