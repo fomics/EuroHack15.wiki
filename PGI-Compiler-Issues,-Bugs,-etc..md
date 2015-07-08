@@ -133,5 +133,8 @@ Inside an 'acc routine' or 'acc parallel' or 'acc kernels', acc update is going 
 
 This prints out information for the data copy for 'x' but not for 'y'.  The runtime has no profile calls in the reduction upload/download operations.  It seems the data uploads for firstprivate are not printed either.
 
+### simple structs should be implicitly copy(); scalars should be implicitly firstprivate
+Cray seems to do the right thing, PGI complains about scalars being live-out, structs aren't getting implicit copy()
+
 ### Suggestion for -ta=tesla:pin
 Right now, -ta=tesla:pin works at runtime by trying to dynamically pin user data at the data clauses.  Perhaps a better solution is to work more like -ta=tesla:managed, to change the malloc/free, new/delete, allocate/deallocate to use pinned memory for dynamic memory and remember that, then to use async transfers for pinned buffers.
