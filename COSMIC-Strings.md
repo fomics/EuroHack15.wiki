@@ -9,7 +9,6 @@
 * Michel Mueller
 * Matthew Colgrove
 
-**Institution:** Univerity of Geneva, University of Sussex, University of the Basque Country
+**Institutions:** Univerity of Geneva, University of Sussex, University of the Basque Country
 
-**Application Area:**   Latfield2D.  Simulate cosmic strings with a field theory approach using Lattice Abelian Higgs (LAH).
-
+**Application Area:**   Latfield2D, a light-weight framework for classical field theory that transparently and efficiently handles parallelisation on small to large (100k+ cores) supercomputers. The framework also includes a fully parallelized FFT and an I/O server. Current 'user codes' of the framework include cosmic string simulations in the Lattice Abelian Higgs model (LAH) and general-relativitistic cosmological N-body simulations (gevolution).
