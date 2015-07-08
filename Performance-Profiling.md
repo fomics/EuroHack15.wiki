@@ -11,6 +11,8 @@ As with all technology,  _the devil is in the details_.   Jean-Guillaume Piccina
 
 [OpenACC profiling examples for CSCS/USI Summer School](https://bitbucket.org/jgphpc/pug/issue/36/summer-school-openacc-cce-perftools)
 
-[CCE -h profile_generate](https://bitbucket.org/jgphpc/pug/issue/44/loop-work-estimates-cce-compiler-only)
+[Cray CCE -h profile_generate](https://bitbucket.org/jgphpc/pug/issue/44/loop-work-estimates-cce-compiler-only)
 
 [Cray Perftools API](https://bitbucket.org/jgphpc/pug/issues/45/perftools-api)
+
+[Cray CRAY_ACC_DEBUG API](https://bitbucket.org/jgphpc/pug/issues/46/cray_acc_debug-api)
