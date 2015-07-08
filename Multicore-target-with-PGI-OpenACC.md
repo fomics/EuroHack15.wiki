@@ -19,4 +19,4 @@ Example:
 
 Here, the compiler is running the loop at line 16 across gangs, which are essentially mapped to OpenMP threads.
 
-If you want to use this feature after the hackathon and you have a PGI 15.7 installation, you can request access to this feature from PGI directly.  We expect to release this for general release before the end of the year.
+If you want to use this feature after the hackathon and you have a PGI 15.7 installation, you can request access to this feature from PGI.  It requires a small modification to the installation to enable it.  We expect to include this feature for general release before the end of the year.
