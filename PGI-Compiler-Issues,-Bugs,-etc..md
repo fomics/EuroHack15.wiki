@@ -139,6 +139,11 @@ Cray seems to do the right thing, PGI complains about scalars being live-out, st
 ## arrays or structs in firstprivate do not get initialized.
 Scalars seem to be handled by using the kernel argument as the firstprivate copy.
 
+### PGI compiler will not inline a routine with 'acc routine' and 'acc loop'
+It's the acc loop that's the problem.  This should get fixed in the next release.  We had some restrictions on inlining with OpenACC directives that predated OpenACC 2.0 and acc routine and orphaned loop directives that no longer apply.
+
+### Interfacing PGI OpenACC with CUDA libraries (cufft, cublas) streams
+The PGI OpenACC does not (by default) use CUDA stream zero for kernel launches and data movement.  The CUDA libraries do, by default, use stream zero.  Stream zero has (or used to have) some unexpected and unfortunate behavior, such that operations on stream zero caused synchronization with all other streams, so PGI decided not to use stream zero by default.  You can override this by linking the application with -Mcuda.  This tells the compiler that you are using CUDA features that will use stream zero, so OpenACC should as well.  Another method is to set the environment variable PGI_ACC_NOSYNCQUEUE to 1.  We will revisit the stream zero behavior and determine whether we should change our default behavior.
 
 ### Suggestion for -ta=tesla:pin
 Right now, -ta=tesla:pin works at runtime by trying to dynamically pin user data at the data clauses.  Perhaps a better solution is to work more like -ta=tesla:managed, to change the malloc/free, new/delete, allocate/deallocate to use pinned memory for dynamic memory and remember that, then to use async transfers for pinned buffers.
