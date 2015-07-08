@@ -2,7 +2,7 @@ The PGI 15.7 compiler installed at the hackathon has a feature to generate paral
 
     -VH15.7 -ta=multicore -Minfo=accel -Mframe
 
-The -VH15.7 flag selects the Hackathon 15.7 release, as described on another page.
+The -VH15.7 flag selects the Hackathon 15.7 release, as described on [[Compiling with Latest Compilers]].
 
 The -ta=multicore flag tells the compiler to interpret the OpenACC compute directives and generate parallel multicore code.  It generates similar code that it would for OpenMP directives.  It current has only a simple parallel schedule (only the outermost gang loop is parallelized) and while auto-vectorization is enabled (with -O2 or -fast), no OpenACC 'loop vector' clauses are honored.  Loop collapsing is also currently disabled.
 
