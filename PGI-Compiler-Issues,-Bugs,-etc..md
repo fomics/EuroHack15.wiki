@@ -75,3 +75,6 @@ The compiler gives an error message about the datatype not matching, but in fact
     real x, y(2), z(3)
     call sub( x, y, z )
     ! here, scalar x is passed to array dummy argument a, preventing the inlinining
+
+### pow math function is not always recognized as a builtin
+In C and C++, if you include <accelmath.h>, most of the common math.h functions (sin, sinf, exp, expf, ...) will be recognized as intrinsic functions for both the CPU and GPU, allowing the compiler to generate efficient inline code where appropriate.  The pow function in C++ has several other versions, such as pow(float,float), pow(double,double), pow(double,int), pow(double,long), and so on.  The powf(float,float) and pow(double,double) versions will be recognized, the others likely will not, and that may cause problems at compile time.
