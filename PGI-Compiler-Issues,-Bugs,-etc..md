@@ -124,5 +124,8 @@ The 'declare present(foo)' should affect the subroutine sub when compiling for t
 ### C switch and Fortran select statements don't work in compute region
 The PGI compiler doesn't generate code for C switch statements or Fortran select statements in device compute regions.  We've known about this problem for a long time, and hope we can resolve this in the near future.
 
+### Compiler should give message for 'update' in acc compute region
+Inside an 'acc routine' or 'acc parallel' or 'acc kernels', acc update is going to be ignored, so perhaps the compiler should give a message.  Similarly for data constructs in an 'acc routine'.
+
 ### Suggestion for -ta=tesla:pin
 Right now, -ta=tesla:pin works at runtime by trying to dynamically pin user data at the data clauses.  Perhaps a better solution is to work more like -ta=tesla:managed, to change the malloc/free, new/delete, allocate/deallocate to use pinned memory for dynamic memory and remember that, then to use async transfers for pinned buffers.
