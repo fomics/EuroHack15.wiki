@@ -104,5 +104,22 @@ Use case:
         }
         . . .
 
+### Fortran module arrays without acc declare create() doesn't always get error
+
+    module mm
+        real, allocatable, dimension(:) :: foo
+    end module
+    subroutine sub
+        use mm
+        !$acc routine vector
+        !$acc declare present(foo)
+        !$acc loop vector
+        do i = 1, ubound(foo,1)
+           foo(i) = foo(i) + 1
+        enddo
+    end subroutine
+
+The 'declare present(foo)' should affect the subroutine sub when compiling for the host, but not for the device.  When compiling for the device, the compiler should give a message that a 'declare create' is still necessary for the module array foo.
+
 ### Suggestion for -ta=tesla:pin
 Right now, -ta=tesla:pin works at runtime by trying to dynamically pin user data at the data clauses.  Perhaps a better solution is to work more like -ta=tesla:managed, to change the malloc/free, new/delete, allocate/deallocate to use pinned memory for dynamic memory and remember that, then to use async transfers for pinned buffers.
