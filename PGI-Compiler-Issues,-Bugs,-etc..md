@@ -127,5 +127,11 @@ The PGI compiler doesn't generate code for C switch statements or Fortran select
 ### Compiler should give message for 'update' in acc compute region
 Inside an 'acc routine' or 'acc parallel' or 'acc kernels', acc update is going to be ignored, so perhaps the compiler should give a message.  Similarly for data constructs in an 'acc routine'.
 
+### no PGI_ACC_NOTIFY notification for reduction variable upload/download
+
+    #pragma acc parallel loop copyin(x) reduction(+:y)
+
+This prints out information for the data copy for 'x' but not for 'y'.  The runtime has no profile calls in the reduction upload/download operations.
+
 ### Suggestion for -ta=tesla:pin
 Right now, -ta=tesla:pin works at runtime by trying to dynamically pin user data at the data clauses.  Perhaps a better solution is to work more like -ta=tesla:managed, to change the malloc/free, new/delete, allocate/deallocate to use pinned memory for dynamic memory and remember that, then to use async transfers for pinned buffers.
