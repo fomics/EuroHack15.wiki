@@ -8,7 +8,7 @@ The -ta=multicore flag tells the compiler to interpret the OpenACC compute direc
 
 The -Minfo=accel flag works as before.
 
-The -Mframe flag is required for the 15.7 release, but will not be necessary in later releases.
+The -Mframe flag is required for the 15.7 release, but will not be necessary in later releases.  If -Mframe flag must follow any optimization flag like -O2 or -fast.
 
 Example:
 
