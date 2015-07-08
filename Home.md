@@ -21,6 +21,7 @@ This page contains material for the EuroHack15 OpenACC hackathon, held July 6-10
 ## Resources:
 * [[Interfacing-OpenACC-with-cuFFT,-BLAS,-MKL,-FFTW]]
 * [[cuBLAS-&-cuRAND-examples]]
+* [[Multiple-MPI-processes-using-the-same-GPU]]
 * [HackPad](https://hackpad.com/EuroHack-d3cCRS1X4xr)
 
 ****
