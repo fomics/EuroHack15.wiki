@@ -145,5 +145,14 @@ It's the acc loop that's the problem.  This should get fixed in the next release
 ### Interfacing PGI OpenACC with CUDA libraries (cufft, cublas) streams
 The PGI OpenACC does not (by default) use CUDA stream zero for kernel launches and data movement.  The CUDA libraries do, by default, use stream zero.  Stream zero has (or used to have) some unexpected and unfortunate behavior, such that operations on stream zero caused synchronization with all other streams, so PGI decided not to use stream zero by default.  You can override this by linking the application with -Mcuda.  This tells the compiler that you are using CUDA features that will use stream zero, so OpenACC should as well.  Another method is to set the environment variable PGI_ACC_NOSYNCQUEUE to 1.  We will revisit the stream zero behavior and determine whether we should change our default behavior.
 
+Alternatively, you can get the CUDA stream used by PGI with:
+
+    #include <openacc.h>
+    ...
+    void* stream = acc_get_cuda_stream( acc_async_sync );
+    cufftSetStream( stream );
+
+or whatever the appropriate cuda library routine is to set the stream.
+
 ### Suggestion for -ta=tesla:pin
 Right now, -ta=tesla:pin works at runtime by trying to dynamically pin user data at the data clauses.  Perhaps a better solution is to work more like -ta=tesla:managed, to change the malloc/free, new/delete, allocate/deallocate to use pinned memory for dynamic memory and remember that, then to use async transfers for pinned buffers.
