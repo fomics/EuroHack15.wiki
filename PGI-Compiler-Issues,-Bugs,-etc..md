@@ -83,7 +83,7 @@ In C and C++, if you include <accelmath.h>, most of the common math.h functions 
 This is not necessarily a bug, but it's annoying and the compiler needs to tell why vector code was not generated.
 
 ### If the only use of a pointer is in a data clause, the pointer assignment is apparently not preserved
-Use case:
+This particularly affects pgc++ (or pgcpp).  It doesn't affect pgcc so much.  Use case:
 
     float* p = inx.p;
     #pragma acc data copyin(p[0:n])
