@@ -1,4 +1,4 @@
-Sadly, I find myself making a list of new bugs found at the hackathon.
+Sadly, I find myself making a list of new bugs found at the hackathon.  Thank you all for your help.
 
 ### Private arrays in adjacent inner acc loop
 Example:
