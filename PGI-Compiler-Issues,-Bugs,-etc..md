@@ -221,3 +221,6 @@ Right now, -ta=tesla:pin works at runtime by trying to dynamically pin user data
 
 ### -noacc flag would be convenient
 Depending on the cray modules loaded, the cray wrapper will add -acc to the PGI compiler build line.  It would be convenient to add -noacc to negate this.
+
+### DEEP COPY
+I got a lot of pressure to implement deep copy, in some form, for Fortran in particular, but also C++ and C, in that order.
