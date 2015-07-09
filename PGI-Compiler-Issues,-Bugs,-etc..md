@@ -179,6 +179,29 @@ Compiling this with pgfortran -acc gives a strange error message
 
 In fact, the 'declare create' data should not appear in data clauses, but that message is wrong.
 
+### passing struct by value causes bad code generation
+
+    typedef struct{
+        int a;
+        float b;
+        float c;
+    } s1;
+    #pragma acc routine seq
+    extern void test2( s1 arg, s1* arg2 );
+
+    . . .
+    s1 x, y[10];
+
+    #pragma acc data copy( x, y )
+    {
+        #pragma acc parallel
+        {
+            test2( x, y );
+        }
+    }
+
+The compiler generates bad code and gets a build error when compiling the call to test2.  The problem is 'x' is passed by value, but the compiler tries to pass it by reference.
+
 ### reduction should be able to leave the result on the device
 
     real :: sum
