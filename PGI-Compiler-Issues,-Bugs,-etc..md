@@ -202,6 +202,34 @@ In fact, the 'declare create' data should not appear in data clauses, but that m
 
 The compiler generates bad code and gets a build error when compiling the call to test2.  The problem is 'x' is passed by value, but the compiler tries to pass it by reference.
 
+### C and C++ const and static const variables should be forward substituted
+
+    const int num = 15;
+    ...
+    for(i=0;i<num;++i)
+
+Compiler should be able to tell that the loop only has 15 iterations.
+Sometimes the variable is a C++ class member
+
+    class foo{
+        static const int nnum = 15;
+    }...
+
+Same thing here.
+
+### Compiler uses vector_length(128) even if the loop only has 15 iterations
+I was working on this very issue last week.
+
+### forward substitute static const int values past assignments.
+
+    const int num = 15;
+    . . . 
+    int nn = num;
+    . . .
+    #pragma acc data copy(a[0:nn])
+
+Here, it should know that nn is 15.
+
 ### reduction should be able to leave the result on the device
 
     real :: sum
