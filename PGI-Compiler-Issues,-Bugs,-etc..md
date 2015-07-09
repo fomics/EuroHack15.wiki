@@ -179,5 +179,19 @@ Compiling this with pgfortran -acc gives a strange error message
 
 In fact, the 'declare create' data should not appear in data clauses, but that message is wrong.
 
+### reduction should be able to leave the result on the device
+
+    real :: sum
+    sum = 0
+    !$acc declare copy(sum)
+    ...
+     !$acc parallel loop reduction(+:sum) async
+     do ...
+       sum = sum + ...
+     enddo
+     ! HERE
+
+Right now, PGI brings the result of the sum back to the host, even though the reduction variable lives on the device.  This synchronizes the host with the device, which we don't want since the loop has the async clause here.  Why not just compute the sum into the device sum variable?!
+
 ### Suggestion for -ta=tesla:pin
 Right now, -ta=tesla:pin works at runtime by trying to dynamically pin user data at the data clauses.  Perhaps a better solution is to work more like -ta=tesla:managed, to change the malloc/free, new/delete, allocate/deallocate to use pinned memory for dynamic memory and remember that, then to use async transfers for pinned buffers.
