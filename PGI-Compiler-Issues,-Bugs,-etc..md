@@ -136,7 +136,7 @@ This prints out information for the data copy for 'x' but not for 'y'.  The runt
 ### simple structs should be implicitly copy(); scalars should be implicitly firstprivate
 Cray seems to do the right thing, PGI complains about scalars being live-out, structs aren't getting implicit copy()
 
-## arrays or structs in firstprivate do not get initialized.
+### arrays or structs in firstprivate do not get initialized.
 Scalars seem to be handled by using the kernel argument as the firstprivate copy.
 
 ### PGI compiler will not inline a routine with 'acc routine' and 'acc loop'
