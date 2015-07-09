@@ -218,3 +218,6 @@ Right now, PGI brings the result of the sum back to the host, even though the re
 
 ### Suggestion for -ta=tesla:pin
 Right now, -ta=tesla:pin works at runtime by trying to dynamically pin user data at the data clauses.  Perhaps a better solution is to work more like -ta=tesla:managed, to change the malloc/free, new/delete, allocate/deallocate to use pinned memory for dynamic memory and remember that, then to use async transfers for pinned buffers.
+
+### -noacc flag would be convenient
+Depending on the cray modules loaded, the cray wrapper will add -acc to the PGI compiler build line.  It would be convenient to add -noacc to negate this.
