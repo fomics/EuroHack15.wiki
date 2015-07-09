@@ -159,5 +159,25 @@ Specifically, acc_get_cuda_stream() takes an argument that is the async queue, a
 
 Also, we include the source for omp_lib.f90 in the src/ directory, we should include the source for openacc.f90 as well.
 
+### strange error message, Fortran module declare create in data copyin
+
+    module e
+     real, save, allocatable :: at(:)
+     !$acc declare create(at)
+    end module
+
+    subroutine sub
+     use e
+     !$acc data copyin(at)
+      call foo
+     !$acc end data
+    end subroutine
+
+Compiling this with pgfortran -acc gives a strange error message
+
+    PGF90-S-0155--Mcuda should be used with CUDA DEVICE module variable: at (e.f90: 8)
+
+In fact, the 'declare create' data should not appear in data clauses, but that message is wrong.
+
 ### Suggestion for -ta=tesla:pin
 Right now, -ta=tesla:pin works at runtime by trying to dynamically pin user data at the data clauses.  Perhaps a better solution is to work more like -ta=tesla:managed, to change the malloc/free, new/delete, allocate/deallocate to use pinned memory for dynamic memory and remember that, then to use async transfers for pinned buffers.
