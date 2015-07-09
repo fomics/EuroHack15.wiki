@@ -154,5 +154,10 @@ Alternatively, you can get the CUDA stream used by PGI with:
 
 or whatever the appropriate cuda library routine is to set the stream.
 
+### Fortran interfaces to OpenACC API routines use long instead of int
+Specifically, acc_get_cuda_stream() takes an argument that is the async queue, and it's defined in the spec as an int but in the PGI interface as a long.  It wouldn't be a problem for a value argument, but Fortran uses ref arguments.
+
+Also, we include the source for omp_lib.f90 in the src/ directory, we should include the source for openacc.f90 as well.
+
 ### Suggestion for -ta=tesla:pin
 Right now, -ta=tesla:pin works at runtime by trying to dynamically pin user data at the data clauses.  Perhaps a better solution is to work more like -ta=tesla:managed, to change the malloc/free, new/delete, allocate/deallocate to use pinned memory for dynamic memory and remember that, then to use async transfers for pinned buffers.
