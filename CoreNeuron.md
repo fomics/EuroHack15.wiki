@@ -5,6 +5,8 @@
 * Timothée Ewart
 * Pramod Kumbhar 
 * Aleksandr Ovcharenko 
+* Ben Cumming (mentor)
+* Jakob Progsch (mentor)
 
 **Institution:** École polytechnique fédérale de Lausanne EPFL
 
