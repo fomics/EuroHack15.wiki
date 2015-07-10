@@ -225,6 +225,9 @@ The above loop generates a waitall_async on queue as, not a wait for queue as+1,
 
 This case generates a wait on queue as+1, but not async on queue as.  It works in pgcc.
 
+### Fortran parameter arrays to get to the device
+does declare create work?  Can we just put them there?
+
 ### C and C++ const and static const variables should be forward substituted
 
     const int num = 15;
