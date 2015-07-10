@@ -214,7 +214,10 @@ The above loop generates a waitall, but not async
 
 The above loop dies in pggpp1
 
+    #pragma acc parallel loop present(a[0:n],b[0:n]) async(as) wait(as+1)
+    for( i=0;i<n;++i) a[i] += b[i];
 
+The above loop generates a waitall_async on queue as, not a wait for queue as+1, regardless of how many arguments there are in the wait clause.  This is probably not specific to C++.
 
 ### C and C++ const and static const variables should be forward substituted
 
