@@ -286,5 +286,11 @@ Right now, -ta=tesla:pin works at runtime by trying to dynamically pin user data
 ### -noacc flag would be convenient
 Depending on the cray modules loaded, the cray wrapper will add -acc to the PGI compiler build line.  It would be convenient to add -noacc to negate this.
 
+### opening left curly bracket on pragma line, would be nice to give an error message
+
+    #pragma acc data copyin(x){
+
+It would help to give error on the opening brace.  This was found in a C++ program, but it would be good for C as well.
+
 ### DEEP COPY
 I got a lot of pressure to implement deep copy, in some form, for Fortran in particular, but also C++ and C, in that order.
