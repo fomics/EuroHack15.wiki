@@ -49,6 +49,7 @@ Suggested content for final presentation
 * Speedup (or -down) if possible (1-2 slides...)
 * Candid feedback about your experiences, with the OpenACC paradigm, compilers, tools. Suggestions on how to improve the process (e.g., changes to paradigm "XXX would really help us", better documentation, etc.)
 * Any general comments about EuroHack....
+* We need a copy of your presentation in your team Wiki above.
 
 
 
