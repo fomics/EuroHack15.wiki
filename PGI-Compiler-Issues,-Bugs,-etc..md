@@ -225,6 +225,16 @@ The above loop generates a waitall_async on queue as, not a wait for queue as+1,
 
 This case generates a wait on queue as+1, but not async on queue as.  It works in pgcc.
 
+### Fortran arrays passed as arguments and not accessed locally seem to be bad
+
+    !$acc parallel loop
+    do i = 1, n
+        call foo( a )
+        ....
+    enddo
+
+If a is an array, the address passed to foo seems to be bad.
+
 ### Fortran parameter arrays to get to the device
 does declare create work?  Can we just put them there?
 
