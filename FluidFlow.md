@@ -3,3 +3,9 @@
 **Institution:** United States Naval Academy
 
 **Application area:**  Lattice Boltzmann method (LBM) based computational fluid dynamics simulation code, written in C/C++ with a version that has accelerator support via CUDA. The application supports three-dimensional internal fluid flows over a range of Reynolds numbers – creeping flow through low Mach number turbulent flow.
+
+**Starting point:**  4 MPI ranks and 8x OpenMP threads 2M points --> 174 M lattice point updates / second
+
+**Experiences:**  First OpenACC implementation: 18 M LPU/s; incremental changes.   Breakthrough: 757M LPU/s.  Changed to structure of arrays and achieved 1.3G LPU/s (and CPU version to 227 M LPU/s).
+
+**Positive:** NVIDIA Visual Profiler, PGI compiler information, Cray compiler, Piz Daint access;  Great experience with mentors experts, venue.  
