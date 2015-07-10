@@ -202,6 +202,20 @@ In fact, the 'declare create' data should not appear in data clauses, but that m
 
 The compiler generates bad code and gets a build error when compiling the call to test2.  The problem is 'x' is passed by value, but the compiler tries to pass it by reference.
 
+### C++ compiler dies or generates bad code with parallel loop wait async(as)
+
+    #pragma acc parallel loop present(a[0:n],b[0:n]) async(as) wait
+    for( i=0;i<n;++i) a[i] += b[i];
+
+The above loop generates a waitall, but not async
+
+    #pragma acc parallel loop present(a[0:n],b[0:n]) wait async(as)
+    for( i=0;i<n;++i) a[i] += b[i];
+
+The above loop dies in pggpp1
+
+
+
 ### C and C++ const and static const variables should be forward substituted
 
     const int num = 15;
