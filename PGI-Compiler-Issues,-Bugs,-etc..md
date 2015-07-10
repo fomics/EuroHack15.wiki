@@ -207,7 +207,7 @@ The compiler generates bad code and gets a build error when compiling the call t
     #pragma acc parallel loop present(a[0:n],b[0:n]) async(as) wait
     for( i=0;i<n;++i) a[i] += b[i];
 
-The above loop generates a waitall, but not async
+The above loop generates a waitall, but not an async wait.  It works in pgcc.
 
     #pragma acc parallel loop present(a[0:n],b[0:n]) wait async(as)
     for( i=0;i<n;++i) a[i] += b[i];
@@ -217,7 +217,13 @@ The above loop dies in pggpp1
     #pragma acc parallel loop present(a[0:n],b[0:n]) async(as) wait(as+1)
     for( i=0;i<n;++i) a[i] += b[i];
 
-The above loop generates a waitall_async on queue as, not a wait for queue as+1, regardless of how many arguments there are in the wait clause.  This is probably not specific to C++.
+The above loop generates a waitall_async on queue as, not a wait for queue as+1, regardless of how many arguments there are in the wait clause.  This works in pgcc.
+
+    #pragma acc wait(as+1) async(as)
+    #pragma acc parallel loop present(a[0:n],b[0:n]) async(as)
+    for( i=0;i<n;++i) a[i] += b[i];
+
+This case generates a wait on queue as+1, but not async on queue as.  It works in pgcc.
 
 ### C and C++ const and static const variables should be forward substituted
 
