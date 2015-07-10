@@ -40,3 +40,15 @@ This page contains material for the EuroHack15 OpenACC hackathon, held July 6-10
 * [[CyQuarks]]
 * [[Supernova]]
 * [[HiPSTAR]]
+
+Suggested content for final presentation
+* Maximum 15 minutes total
+* 1-minute repeat summary of application
+* Explain the starting point (e.g., CPU-code compiled with PGI, CCE)
+* Steps you made porting the code to GPU (e.g., which components ported)
+* Speedup (or -down) if possible (1-2 slides...)
+* Candid feedback about your experiences, with the OpenACC paradigm, compilers, tools. Suggestions on how to improve the process (e.g., changes to paradigm "XXX would really help us", better documentation, etc.)
+* Any general comments about EuroHack....
+
+
+
