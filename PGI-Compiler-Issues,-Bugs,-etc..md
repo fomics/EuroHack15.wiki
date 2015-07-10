@@ -235,6 +235,9 @@ This case generates a wait on queue as+1, but not async on queue as.  It works i
 
 If a is an array, the address passed to foo seems to be bad.
 
+### data construct containing OpenMP parallel region seems to fail
+Getting no output at all.  I'm going to try to create a reproducer.
+
 ### Fortran parameter arrays to get to the device
 does declare create work?  Can we just put them there?
 
