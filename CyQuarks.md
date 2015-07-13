@@ -13,3 +13,6 @@
 **Experiences:** refactoring was needed (some changes unpleasant); some optimizations difficult to maintain; hackathon was an excellent opportunity, better than tutorials with toy examples; ease-in day would have been useful (Sunday?)
 
 **Future:** CUDA code will be used in production, will make the initial setup much faster.
+
+[Final Presentation](https://github.com/fomics/EuroHack15/blob/master/doc/FinalPresentations/CyQuarks.pdf)
+
