@@ -23,3 +23,5 @@
 **Future:** Next project: N-body, must port solvers themselves to GPUs.  
 
 **Issues:** Poor documentation of cuFFT, lost 10 hours.
+
+[Final Presentation](https://github.com/fomics/EuroHack15/blob/master/doc/FinalPresentations/cosmic_strings.pdf)
