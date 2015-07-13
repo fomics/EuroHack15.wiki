@@ -14,4 +14,6 @@
 * some components work only with PGI others only with Cray
 * networking with OpenACC community
 
+[Final Presentation](https://github.com/fomics/EuroHack15/blob/master/doc/FinalPresentations/Team_HiPSTAR.pdf)
+
 **Future:**  Not public code; future depends on whether we get access to GPU platforms (would consider development or preparatory project)
