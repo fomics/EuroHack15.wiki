@@ -237,9 +237,10 @@ If a is an array, the address passed to foo seems to be bad.
 
 ### data construct containing OpenMP parallel region seems to fail
 Getting no output at all.  I'm going to try to create a reproducer.
+MW: was able to reproduce this, the problem is C++ interface losing the end-of-data region tag.
 
 ### Fortran parameter arrays to get to the device
-does declare create work?  Can we just put them there?
+does declare create work?  Can we just put them there always?
 
 ### C and C++ const and static const variables should be forward substituted
 
@@ -281,7 +282,7 @@ Here, it should know that nn is 15.
      enddo
      ! HERE
 
-Right now, PGI brings the result of the sum back to the host, even though the reduction variable lives on the device.  This synchronizes the host with the device, which we don't want since the loop has the async clause here.  Why not just compute the sum into the device sum variable?!
+Right now, PGI brings the result of the sum back to the host, even though the reduction variable lives on the device.  This synchronizes the host with the device, which we don't want since the loop has the async clause here.  Why not just compute the sum into the device sum variable?!  What does the spec allow?  Only for async?
 
 ### Suggestion for -ta=tesla:pin
 Right now, -ta=tesla:pin works at runtime by trying to dynamically pin user data at the data clauses.  Perhaps a better solution is to work more like -ta=tesla:managed, to change the malloc/free, new/delete, allocate/deallocate to use pinned memory for dynamic memory and remember that, then to use async transfers for pinned buffers.
