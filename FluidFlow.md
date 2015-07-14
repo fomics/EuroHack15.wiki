@@ -17,4 +17,6 @@
 
 **Experiences:**  First OpenACC implementation: 18 M LPU/s; incremental changes.   Breakthrough: 757M LPU/s.  Changed to more efficient data access (improved cache hits), achieved 1.3G LPU/s (this also improved the CPU-only version to 227 M LPU/s).
 
-**Positive:** NVIDIA Visual Profiler, PGI compiler information, Cray compiler, Piz Daint access;  Great experience with mentors, experts, venue.  
+**Positive:** NVIDIA Visual Profiler, PGI compiler information, Cray compiler, Piz Daint access;  Great experience with mentors, experts, venue.
+
+[Final Presentation](https://github.com/fomics/EuroHack15/blob/master/doc/FinalPresentations/FluidFlow.pdf)
