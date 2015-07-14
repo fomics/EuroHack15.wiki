@@ -11,3 +11,5 @@
 **Issues:** compiler problems with both PGI and Cray (reported).  In particular ASYNC(tid) for ACC parallel region with OMP multithreaded region not properly supported on Cray.  
 
 **Future:** frustration comes from seeing the potential solution but not finding a way to work around compiler limitations, e.g., lack of reductions in parallel regions.
+
+[Final Presentation](https://github.com/fomics/EuroHack15/blob/master/doc/FinalPresentations/gadget3_acc.pdf)
