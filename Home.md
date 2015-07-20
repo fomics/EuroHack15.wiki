@@ -28,6 +28,14 @@ This page contains material for the EuroHack15 OpenACC hackathon, held July 6-10
 * [HackPad](https://hackpad.com/EuroHack-d3cCRS1X4xr)
 
 ****
+## OpenACC Wish List:
+
+These OpenACC "wannahaves" were synthesized from the HackPad and other user input:
+
+[[Extensions to standard]]
+
+
+****
 
 ## Application Teams
 
