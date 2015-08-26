@@ -35,4 +35,4 @@ Initially GPU 1.4x slower than code running on 1 full 8-threaded node.  Solver w
 
 Port solver to GPU.  
 
-
+[Final Presentation](https://github.com/fomics/EuroHack15/blob/master/doc/FinalPresentations/Final_CoreNeuron.pdf)
