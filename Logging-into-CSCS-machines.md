@@ -5,7 +5,7 @@ Your account will be given to you either by the project lead or one of the proje
 ### Accessing CSCS systems - the front end node Ela
 
 You will be given a EuroHack account with a username of the form hckXX (for some number XX) and
-a password. The account is valid until July 15, 2016.
+a password. The account is valid until July 17, 2015.
 
 In order to gain access to CSCS systems you need to first access our front-end machine Ela which is
 accessible as ela.cscs.ch.
