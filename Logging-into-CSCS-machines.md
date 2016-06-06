@@ -5,7 +5,7 @@ Your account will be given to you either by the project lead or one of the proje
 ### Accessing CSCS systems - the front end node Ela
 
 You will be given a EuroHack account with a username of the form hckXX (for some number XX) and
-a password. The account is valid until July 17, 2015.
+a password. The account is valid until July 15, 2016.
 
 In order to gain access to CSCS systems you need to first access our front-end machine Ela which is
 accessible as ela.cscs.ch.
@@ -108,11 +108,11 @@ For MPI jobs that are to be launched on the compute nodes you need to use the �
 how many processes you wish to launch. For example, to launch 8 processes of the myexe1
 executable you would issue the following command:
 
-`aprun -n 8 ./myexe1`
+`srun -n 8 ./myexe1`
 
 ### Running MPI/OpenMP hybrid jobs
 
-aprun offers the flexibility to run multi-threaded distributed jobs, e.g., using both MPI and OpenMP. A
+srun offers the flexibility to run multi-threaded distributed jobs, e.g., using both MPI and OpenMP. A
 common configuration (but by no means always the most efficient one!) is to run one MPI process
 per node, and 8 threads on the 8 cores of the Intel Sandybridge socket. E.g., for 4 processes each
 with 8 threads, you would use:
@@ -126,4 +126,4 @@ OMP_NUM_THREADS variable and then you need to tell aprun that you want 4 process
 n” flag with 8 threads using the “-d” flag as follows:
 
 `export OMP_NUM_THREADS=8`
-`aprun -n 4 -d 8 ./ompexe1`
+`srun -n 4 -d 8 ./ompexe1`
