@@ -126,4 +126,5 @@ OMP_NUM_THREADS variable and then you need to tell aprun that you want 4 process
 n” flag with 8 threads using the “-d” flag as follows:
 
 `export OMP_NUM_THREADS=8`
+
 `srun -n 4 -d 8 ./ompexe1`
